@@ -13,4 +13,5 @@ Current delta (2014-05-27) from povray/povray, master branch:
 * sphere sweep: added the suggested fix for FS#243
 * Unix specific: display status sooner, avoid dodging original error when it is in the option setting.
 * removed tiny rotation of text
-
+* fix for FS#313
+* fix for FS#324
