@@ -1,4 +1,4 @@
-[Hgpovray](/Hgpovray)
+[Hgpovray](Hgpovray)
 ***
 # Pattern
 
@@ -22,7 +22,7 @@ Syntax is:
 
 if two adjacent cells have the same value, the seam between them is removed, allowing to make concave cell. 
 
-![Masonry pattern](/Hgpovray/image/LeForgeronMasonry.png "Masonry pattern")
+![Masonry pattern](image/LeForgeronMasonry.png "Masonry pattern")
 
     #version 3.7;
     global_settings{ assumed_gamma 1.0 }
@@ -84,7 +84,7 @@ For N points, returns in the range 0 to 1 the value k/(N-1) where k is ordinal o
 
 * first point, because any <ptX> could be a duplicate value of a previous one in the list. 
 
-![Voronoi pattern](/Hgpovray/image/LeForgeronVoronoi.png "Voronoi pattern")
+![Voronoi pattern](image/LeForgeronVoronoi.png "Voronoi pattern")
 
     #version 3.7;
     global_settings{ assumed_gamma 1.0 }
@@ -150,7 +150,7 @@ For N points, returns in the range 0 to 1 the value k/(N-1) where k is ordinal o
         }
       }
     }
-![Proximity](/Hgpovray/image/LeForgeronProximity.png "Proximity pattern")
+![Proximity](image/LeForgeronProximity.png "Proximity pattern")
 
     proximity { Object_Description } [ PATTERN_MODIFIER | radius Radius_of_Sampling ]...
 
@@ -162,7 +162,7 @@ The default radius of sampling is 1.0. A weighted sampling is performed inside t
 ## With objects
 
 
-![Proportion and Binary](/Hgpovray/image/LeForgeronProportionAndBinary.png "Proportion and Binary patterns")
+![Proportion and Binary](image/LeForgeronProportionAndBinary.png "Proportion and Binary patterns")
 
     binary { OBJECT_LIST } [ PATTERN_MODIFIERS ]
     proportion { OBJECT_LIST } [ PATTERN_MODIFIERS ]
