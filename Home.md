@@ -3,14 +3,14 @@ Master
 
 This branch is used only for suggestion of corrections, or extensions without addition of keywords.
 
-* [Documentation of changes](Master/Home)
+* [Documentation of changes](Master)
 
 Hgpovray
 ========
 
 The source of a derivative of povray, with my personal additions.
 
-* [Documentation of additions](Hgpovray/Home)
+* [Documentation of additions](Hgpovray)
 
 How to compile
 ==============

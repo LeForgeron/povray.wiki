@@ -2,19 +2,13 @@
 
 The source of a derivative of povray, with my personal additions.
 
-A Mercurial version can be found at https://bitbucket.org/LeForgeron/hgpovray
+A Mercurial version can be found at https://bitbucket.org/LeForgeron/povray
 
-A Git version can be found at https://github.org/LeForgeron/Hgpovray
+A Git version can be found at https://github.org/LeForgeron/povray
 
 Website of the original: http://www.povray.org/
 
 Repository of the original (in git format): https://github.com/POV-Ray/povray
-
-## How to compile
-
-It's identical to the original version. 
-
-* [Compilation steps](Compilation)
 
 ## Quick view
 
