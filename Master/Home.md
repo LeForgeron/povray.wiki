@@ -7,8 +7,5 @@ Current delta (2014-05-27) from povray/povray, master branch:
 ** removed the preliminary workaround for FS#81 (not effective, was adding noise)
 ** added the suggested fix for FS#243
 * Unix specific: display status sooner, avoid dodging original error when it is in the option setting.
+* removed tiny rotation of text
 
-
-More experimental code can be found at https://bitbucket.org/LeForgeron/hgpovray , but that's a mercurial repository, not a git one. (and it was forked far ahead from the git one)
-
-Nevertheless, https://github.com/LeForgeron/Hgpovray is a git export of it, if it can make your life easier.
