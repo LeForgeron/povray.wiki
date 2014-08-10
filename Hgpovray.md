@@ -18,8 +18,6 @@ A tour of the experimental additions are visible at my page in the Official Wiki
 
 http://wiki.povray.org/content/User:Le_Forgeron
 
-[You can also have a short preview here](../distribution/scenes/hgpovray.htm)
-
 ## List of additions
 
 * [Splines](Splines)
