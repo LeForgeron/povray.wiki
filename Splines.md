@@ -31,7 +31,7 @@ That spline will go through all its points, smoothly.
 
 ![](image/LeForgeronSpline00.png)
 
-```c
+```
 spline {
   akima_spline
   time_Val_1, <Vector_1> [,]
