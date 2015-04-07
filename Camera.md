@@ -2,6 +2,18 @@
 ***
 # Camera
 
+##Access to camera information
+
+These pieces of information are in read-only mode. You cannot use them to modify the actual value (no `#declare` or `#local`). The various vectors might have been updated by transform and look_at.
+
+-    `camera_type` is a string containing the type of the camera (but not its subtype, so cylinder camera might be ambiguous).
+-    `camera_up` is the actual up vector of the camera.
+-   `camera_right` is the actual right vector of the camera.
+-   `camera_direction` is the actual direction vector of the camera.
+-   `camera_location` is the actual location of the camera. 
+
+In case of scene with multiple cameras, each keyword can be followed by an usual array notation to access the relevant camera. (e.g. **camera_up[3]** for the fourth camera)
+
 ##Additional camera to map a planet 
 
 ![perspective](image/LeForgeronCamera_perspective.png  "perspective")
