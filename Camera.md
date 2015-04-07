@@ -14,6 +14,44 @@ These pieces of information are in read-only mode. You cannot use them to modify
 
 In case of scene with multiple cameras, each keyword can be followed by an usual array notation to access the relevant camera. (e.g. **camera_up[3]** for the fourth camera)
 
+## Stereographic camera (for 3D vision from 2D image)
+
+
+The `right`'s length is adjusted automatically to take into account that there is two images. Just use the same `right` you would with a picture of half the width.
+
+Or think of it the other way : the view is HxW, the rendering is to be done for a Hx(2W).
+
+```
+camera
+{ stereo distance (clock <0 ? -26:26 )
+  parallaxe atan2(13*clock,300)
+ location -300*z
+ right image_width/image_height*x
+ direction z
+ up y
+ angle 15
+ }
+```
+
+- `distance` provides the distance, along the `right` axis's direction, between the eyes. The `location` of the camera is the middle point.
+  *        use a positive value for parallel viewing
+  *        use a negative value for cross-eyed viewing
+  *        default is 0
+ 
+![parallel](image/LeForgeronStereoParallel.png "parallel viewing")
+![cross-eyed](image/LeForgeronStereoCrossed.png "cross-eyed viewing")
+- `parallaxe` is the angle between the eyes's `direction`:
+  *     should normally be of the same sign of distance (for focusing on one target, as predators do)
+    + opposite sign can be used for simulating herbivores's vision
+  *     normal value is atan2( half `distance` value, distance to focus along `direction` )
+  *     focus point would be in the middle of each image
+  *     default is 0 
+
+![parallaxe](image/LeForgeronStereoFocus.png "parallel viewing with 0 parallaxe")
+
+
+
+
 ##Additional camera to map a planet 
 
 ![perspective](image/LeForgeronCamera_perspective.png  "perspective")
