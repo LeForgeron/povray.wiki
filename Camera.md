@@ -39,7 +39,9 @@ camera
   *        default is 0
  
 ![parallel](image/LeForgeronStereoParallel.png "parallel viewing")
+
 ![cross-eyed](image/LeForgeronStereoCrossed.png "cross-eyed viewing")
+
 - `parallaxe` is the angle between the eyes's `direction`:
   *     should normally be of the same sign of distance (for focusing on one target, as predators do)
     + opposite sign can be used for simulating herbivores's vision
