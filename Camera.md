@@ -2,4 +2,154 @@
 ***
 # Camera
 
+##Additional camera to map a planet 
+
+![perspective](image/LeForgeronCamera_perspective.png  "perspective")
+
+- position the camera as a satellite above the center point of the map (**location**)
+- direction should point (relatively) to the center of the planet (**location**+**direction** == center)
+- aspect ratio of output image should match the expected ratio of the projection, unless you want it otherwise for a stretched result
+
+###aitoff_hammer
+
+- ratio 2:1
+
+![aitoff_hammer](image/LeForgeronCamera_aitoff_hammer.png  "aitoff_hammer")
+
+###eckert_iv 
+
+- ratio 2:1
+
+![eckert_iv](image/LeForgeronCamera_eckert_iv.png  "eckert_iv")
+
+###eckert_vi 
+
+- ratio 2:1
+
+![eckert_vi](image/LeForgeronCamera_eckert_vi.png  "eckert_vi")
+###lambert_azimuthal
+
+- ratio 1:1
+
+![lambertazi](image/LeForgeronCamera_lambertazi.png  "lambertazi")
+
+###mercator 
+
+- ratio is up to you, it's impossible to reach the poles
+
+![mercat](image/LeForgeronCamera_mercat.png  "mercat")
+
+###miller_cylindrical 
+
+- ratio 1.3638862 or 1:0.733 
+
+![miller](image/LeForgeronCamera_miller.png  "miller")
+
+###mollweide 
+
+- ratio 2:1
+
+![mollweide](image/LeForgeronCamera_mollweide.png  "mollweide")
+###platecarree 
+
+- ratio 2:1
+
+![platecarree](image/LeForgeronCamera_platecarree.png  "platecarree")
+###van_der_grinten 
+
+- ratio 1:1
+
+![van_der_grinten](image/LeForgeronCamera_van_der_grinten.png  "van_der_grinten")
+
+### Cylindrical Equal Area Projection
+
+- ratio formula is π.cos²(φ) with φ the standard parallel.
+
+####balthasart 
+
+- ratio is about 1.3
+- the standard parallel of the projection is 50°
+
+![balthasart](image/LeForgeronCamera_balthasart.png  "balthasart")
+
+####behrmann 
+
+- ratio is 3π:4 (about 2.36)
+- the standard parallel of the projection is 30°
+
+![behrmann](image/LeForgeronCamera_behrmann.png  "behrmann")
+
+
+####edwards 
+
+- ratio is about 2
+- the standard parallel of the projection is 37°24'
+
+![edwards](image/LeForgeronCamera_edwards.png  "edwards")
+
+####gall 
+
+- ratio is π:2 or golden ratio (φ) (both near 1.6)
+- the standard parallel of the projection is 45°
+
+![gall](image/LeForgeronCamera_gall.png  "gall")
+
+####hobo_dyer 
+
+- ratio is about 2
+- the standard parallel of the projection is 37°30'
+
+![hobo_dyer](image/LeForgeronCamera_hobo_dyer.png  "hobo_dyer")
+
+####lambert_cylindrical
+
+- ratio is π
+- the standard parallel of the projection is 0°
+
+![lambertcyl](image/LeForgeronCamera_lambertcyl.png  "lambertcyl")
+
+####peters 
+
+- ratio is about π:2 or golden ratio φ (not exactly the same thing, but around 1.6).
+- the standard parallel of the projection is 44.138°. 
+
+![peters](image/LeForgeronCamera_peters.png  "peters")
+
+####smyth_craster 
+
+- ratio is about 2
+- the standard parallel of the projection is 37°04'
+
+![smyth_craster](image/LeForgeronCamera_smyth_craster.png  "smyth_craster")
+
+### unfolding platonic
+
+Of the 5 platonic solids, 4 are easy to unfold to make a map. The dodecahedron is not available so far. 
+
+
+####tetra 
+
+- ratio is about 2.886 ( 5:√3 ) 
+
+![tetra](image/LeForgeronCamera_tetra.png  "tetra")
+
+####cube 
+
+- ratio is 2.5 ( 5:2 )
+
+![cube](image/LeForgeronCamera_cube.png  "cube")
+
+
+####octa 
+
+- ratio is about 2.3 ( 4:√3 )
+
+![octa](image/LeForgeronCamera_octa.png  "octa")
+
+
+####icosa 
+
+- ratio is about 2.1169 ( 11:3√3 )
+
+![icosa](image/LeForgeronCamera_icosa.png  "icosa")
 
