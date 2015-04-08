@@ -28,20 +28,12 @@ Syntax is
 -    the **string of text** can use \n to start a new paragraph. 
 
 
-<table border="4"><caption>For the following picture</caption>
-<tr bgcolor="#FFEECC"><th>thickness : 0.01
-<br/>
-interparagraph factor : 1.5
-<br/>
-<br/>
-width : 30
-<br/>
-interline height : -1
-</th><th>justification : 1<br/>cut word</th><th>justtification : 0<br/>wrap word</th></tr>
-<tr><th bgcolor="#FFEECC">left adjustment : +2</th><td>&nbsp;</td><td>&nbsp;</td></tr>
-<tr><th bgcolor="#FFEECC">left adjustment : 0</th><td>&nbsp;</td><td>&nbsp;</td></tr>
-<tr><th bgcolor="#FFEECC">left adjustment : -2</th><td>&nbsp;</td><td>&nbsp;</td></tr>
-</table>
+Left adjustement | Justification : 1, cut Word | Justification : 0, wrap Word
+--:|:--:|:--:
+**+2**|  |
+**0**|  |
+**-2**|  |
+
 
 ![Illustration with 6 galley](image/LeForgeronGalley.png "Illustration with 6 galley")
 
