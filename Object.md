@@ -27,6 +27,7 @@ Syntax is
 -    **justification** is 0 or less for word wrapping (do not cut words, ragged right side, width can be overruled), any positive value for letter folding (cut words, enforce the width)
 -    the **string of text** can use \n to start a new paragraph. 
 
+For the following picture, thickness : 0.01, interparagraph factor : 1.5, width : 30, interline height : -1, and 
 
 Left adjustement | Justification : 1, cut Word | Justification : 0, wrap Word
 --:|:--:|:--:
