@@ -23,6 +23,7 @@ http://wiki.povray.org/content/User:Le_Forgeron
 * [Splines](Splines)
 * [Camera](Camera)
 * [Tesselation](Tesselation)
+* [Object](Object)
 * [Pattern](Pattern)
 * [Warp](Warp)
 
