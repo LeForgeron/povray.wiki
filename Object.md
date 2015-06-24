@@ -2,6 +2,32 @@
 ***
 # Object
 
+## Access to part of compound object
+
+Compound objects can be made of:
+- Constructive Solid Geometry (CSG : difference, union, merge, intersection)
+- Generalised Symetric Difference (GSD: interunion, intermerge)
+
+### Data access
+
+The `children` function take an object as parameter, and return the number of first level sub-objects in it.
+
+- if parameter is not compound compatible, it returns -1
+
+### Getting a copy of an object inside a compound object
+
+A small SDL extension, to retrieve the object inside an existing compound object (CSG or GSD).
+
+```
+child { CSG_Object_ID }( Index )
+```
+
+The index start at 0 for the first child of the CSG. Only the first level of the CSG is explored (recursion in CSG structure must be handled the same way: with recursion).
+
+It is recommended to use `children( CSG_Object_ID )` to check the object first, as `child` generates an error whenever:
+- the object is not compound
+- the index is out of bound in regard to the number of first level subobject in the compound object
+
 ## Galley
 
 Similar to text, with formatting as traditional printing galley.
@@ -40,4 +66,97 @@ Left adjustement | Justification : 1, cut Word | Justification : 0, wrap Word
 
 ## GSD : Generalised Symetric Difference
 
+```
+RANGE: (NUMBER|VECTOR)[,RANGE]
+VECTOR: <NUMBER, NUMBER>
+NUMBER: number of intersection, negative number are added to total number of object+1
+```
 
+![GSD](image/LeForgeronGSD.png "GSD") 
+
+The minimal number of objects is three. 
+
+### Interunion
+
+syntax is
+```
+interunion { 
+  OBJECTS...
+  [range{ RANGE } ]*
+  [OBJECT_MODIFIERS...] 
+ }
+```
+![Interunion](image/LeForgeronInterunion.png "Interunion")
+```
+#version 3.7;
+global_settings { assumed_gamma 1.0 }
+
+camera { location -560*z
+         direction z
+         up y
+         right image_width*x/image_height
+         angle 5
+       }
+
+#include "colors.inc"
+
+interunion{
+#for(i,0,359.99,60)
+#local pos= vrotate(6*x,i*z);
+            cylinder { pos-z,pos+31*z,10 texture { pigment { color CH2RGB(i) filter 0.45 } } }
+#end
+            range { <2,4> }
+            clipped_by {cylinder { 30*z,0, 20  } }
+          }
+
+box { 30*z-20*x-20*y, 30*z+20*x+20*y texture { pigment { color White }}}
+
+light_source { 10*<0,0,-20>, 0.9 }
+light_source { 10*<-5,10,-50>, 0.9 }
+light_source { 10*<-10,10,-50>, 0.9 }
+light_source { 10*<5,10,-50>, 0.9 }
+light_source { 10*<10,10,-50>, 0.9 }
+```
+
+### Intermerge
+
+syntax is
+
+```
+intermerge { 
+  OBJECTS...
+  [range{ RANGE } ]*
+  [OBJECT_MODIFIERS...] 
+ }
+```
+![Intermerge](image/LeForgeronIntermerge.png "Intermerge")
+```
+#version 3.7;
+global_settings { assumed_gamma 1.0 }
+
+camera { location -560*z
+         direction z
+         up y
+         right image_width*x/image_height
+         angle 5
+       }
+
+#include "colors.inc"
+
+intermerge{
+#for(i,0,359.99,60)
+#local pos= vrotate(6*x,i*z);
+            cylinder { pos-z,pos+31*z,10 texture { pigment { color CH2RGB(i) filter 0.45 } } }
+#end
+            range { <2,4> }
+            clipped_by {cylinder { 30*z,0, 20  } }
+          }
+
+box { 30*z-20*x-20*y, 30*z+20*x+20*y texture { pigment { color White }}}
+
+light_source { 10*<0,0,-20>, 0.9 }
+light_source { 10*<-5,10,-50>, 0.9 }
+light_source { 10*<-10,10,-50>, 0.9 }
+light_source { 10*<5,10,-50>, 0.9 }
+light_source { 10*<10,10,-50>, 0.9 }
+```

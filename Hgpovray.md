@@ -20,11 +20,11 @@ http://wiki.povray.org/content/User:Le_Forgeron
 
 ## List of additions
 
-* [Splines](Splines)
-* [Camera](Camera)
+* [Splines](Splines): data access, six types
+* [Camera](Camera): data access, stereographic, seventeen carthographic types
 * [Tesselation](Tesselation)
-* [Object](Object)
-* [Pattern](Pattern)
+* [Object](Object): long folding text, generalised symetric difference, object & data access from CSG
+* [Pattern](Pattern): user controled crackle, proximity, based on list of objects
 * [Warp](Warp)
 
 
