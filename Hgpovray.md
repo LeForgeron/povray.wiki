@@ -22,9 +22,9 @@ http://wiki.povray.org/content/User:Le_Forgeron
 
 * [Splines](Splines): data access, six types
 * [Camera](Camera): data access, stereographic, seventeen carthographic types
-* [Tesselation](Tesselation)
-* [Object](Object): long folding text, generalised symetric difference, object & data access from CSG
+* [Tesselation](Tesselation): six methods from solid object to new mesh, gts import and export gts, stl export, nine transformations from mesh to new mesh
+* [Object](Object): long auto-folding text, generalised symetric difference, object & data access from CSG
 * [Pattern](Pattern): user controled crackle, proximity, based on list of objects
-* [Warp](Warp)
+* [Warp](Warp): wrapping around four shapes
 
 
