@@ -19,11 +19,11 @@ If you downloaded the branch, have a look at `distribution/scenes/hgpovray.htm`
 
 ## List of additions
 
-* :cherry_blossom: :roller_coaster: [Splines](Splines): data access, six types
-* :tulip: :camera: [Camera](Camera): data access, stereographic, seventeen carthographic types
-* :maple_leaf: :envelope: [Tesselation](Tesselation): six methods from solid object to new mesh, gts import and export, stl export, nine transformations from mesh to new mesh
-* :rose: :package: [Object](Object): long auto-folding text, generalised symetric difference, object & data access from CSG
-* :sunflower: :rainbow: [Pattern](Pattern): user controled crackle, proximity, based on list of objects
-* :hibiscus: :lollipop: [Warp](Warp): wrapping around four shapes
+* :roller_coaster: [Splines](Splines): data access, six types
+* :camera: [Camera](Camera): data access, stereographic, seventeen carthographic types
+* :envelope: [Tesselation](Tesselation): six methods from solid object to new mesh, gts import and export, stl export, nine transformations from mesh to new mesh
+* :package: [Object](Object): long auto-folding text, generalised symetric difference, object & data access from CSG
+* :rainbow: [Pattern](Pattern): user controled crackle, proximity, based on list of objects
+* :lollipop: [Warp](Warp): wrapping around four shapes
 
 

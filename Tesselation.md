@@ -3,10 +3,11 @@
 # Tesselation
 
 ```text
-Yoda: Yes, run! Yes, a Jedi\'s strength flows from the Renderer. But beware of the dark side. 
-      Mesh, Heightfield, Bicubic Patch; the dark side of the Force are they. Easily they flow, 
-      quick to join you in a fight. If once you start down the dark path, 
-      forever will it dominate your destiny, consume you it will, as it did Isosurface\'s apprentice.
+Yoda: Yes, run! Yes, a Jedi\'s strength flows from the Renderer. But beware
+      of the dark side. Mesh, Heightfield, Bicubic Patch; the dark side of 
+      the Force are they. Easily they flow, quick to join you in a fight. 
+      If once you start down the dark path, forever will it dominate your 
+      destiny, consume you it will, as it did Isosurface\'s apprentice.
 Luke: Parametric precompute... Is the dark side stronger?
 Yoda: No, no, no. Quicker, easier, more seductive.
 Luke: But how am I to know the good side from the bad?
