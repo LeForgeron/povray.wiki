@@ -16,3 +16,4 @@ Current delta (2015-08-03) from povray/povray, master branch:
 * fix for FS#313 (crash with Radiosity in pov::RadiosityFunction::BeforeTile due to assertion)
 * fix for FS#324 (rendering mesh/mesh2 artifact, regression from 3.6)
 * fix for FS#331 (intersection causes quadric to disappear)
+* fix for memory corruption when using splines (might result in crash)
