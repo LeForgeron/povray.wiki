@@ -3,7 +3,7 @@
 # Master
 
 
-Current delta (2015-08-03) from povray/povray, master branch:
+Delta (2015-08-03) from povray/povray, master branch:
 
 * Can parse long string (as long as C++ is happy allocating the intermediate std::string object : beware of memory overrun if your process is not limited in term of allocated memory. 256 was too short)
 * Default bounding is really 3, as reported (but 1 was used if not specified)
@@ -17,3 +17,4 @@ Current delta (2015-08-03) from povray/povray, master branch:
 * fix for FS#324 (rendering mesh/mesh2 artifact, regression from 3.6)
 * fix for FS#331 (intersection causes quadric to disappear)
 * fix for memory corruption when using splines (might result in crash)
+* fix Julia fractal with hypercomplex, a typo made the .y component was used also as .z

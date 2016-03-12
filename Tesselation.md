@@ -154,7 +154,7 @@ As trace is used, the texture from the intersection point is available and can b
 ## Mesh from and to file
 
 ### Loading
-
+#### GTS
 A GTS file can be loaded with gts_load.
 
 ```
@@ -194,6 +194,24 @@ gts_load can be used to create a mesh of its own or to incorporate the mesh of t
 OR
 
  gts_load { filename [right] 
+
+ [Object_Mods...]
+ }
+```
+#### STL
+
+A mesh can be loaded with stl_load. Beware of I/O restrictions.
+
+Aside from the filename of the file to load, the right keyword can be used to change the default left-handed coordinate system to a right-handed one.
+
+stl_load is used to create a mesh of its own.
+
+Only a binary stl file can be loaded:
+- text stl file format is not supported
+- normal and attribute are not taken into account
+
+```
+ stl_load { filename [right] 
 
  [Object_Mods...]
  }

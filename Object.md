@@ -2,6 +2,48 @@
 ***
 # Object
 
+## Access to data of mesh (including mesh2)
+
+- Returns the number of triangles in the mesh
+```
+get_triangle_count( MESH )
+```
+
+- Returns the number of vertices in the mesh
+```
+get_vertex_count( MESH )
+```
+
+- Returns the number of normal vectors in the mesh
+```
+get_normal_count( MESH )
+```
+
+- Returns the vertex vector that corresponds to the given index value (starting from 0)
+```
+get_vertex( MESH, INDEX )
+```
+
+- As get_vertex, but returns a normal vector
+```
+get_normal( MESH, INDEX )
+```
+
+- Returns a vector containing index values to vertices for the triangle number INDEX (starting from 0). This can be used to read the three vertices of the triangle calling get_vertex() with each vector component
+```
+get_vertex_indices( MESH, INDEX )
+```
+
+- The same as get_vertex_indices(), but returns indices to the normal vectors of the triangle number INDEX
+```
+get_normal_indices( MESH, INDEX )
+```
+
+- Tells whether the triangle number INDEX is smooth or not.
+```
+is_smooth_triangle( MESH, INDEX )
+```
+
 ## Access to part of compound object
 
 Compound objects can be made of:

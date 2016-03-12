@@ -2,7 +2,7 @@
 ***
 # Camera
 
-##Access to camera information
+## Access to camera information
 
 These pieces of information are in read-only mode. You cannot use them to modify the actual value (no `#declare` or `#local`). The various vectors might have been updated by transform and look_at.
 
@@ -13,6 +13,13 @@ These pieces of information are in read-only mode. You cannot use them to modify
 -   `camera_location` is the actual location of the camera. 
 
 In case of scene with multiple cameras, each keyword can be followed by an usual array notation to access the relevant camera. (e.g. **camera_up[3]** for the fourth camera)
+
+## other fisheye camera
+
+- `fisheye_orthographic` for r = F.sin(theta)
+- `fisheye_equisolid_angle` for r = F.2.sin(theta/2)
+- `fisheye_stereographic` for r = F.2.tan(theta/2)
+
 
 ## Stereographic camera (for 3D vision from 2D image)
 
