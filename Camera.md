@@ -59,6 +59,24 @@ camera
 ![parallaxe](image/LeForgeronStereoFocus.png "parallel viewing with 0 parallaxe")
 
 
+## omni directional stereo camera
+
+```
+camera 
+{ omni_directional_stereo
+  distance 1
+  location 0
+  up y
+  right x
+  direction z
+}
+```
+
+- `distance` provides the distance, along the `right` axis's direction, between the eyes. The `location` of the camera is the middle point.
+
+The left eye is on top, and the right eye is of course the lower part.
+
+![ods](image/LeForgeronODS.png "Omni Directional Stereo, ODS")
 
 
 ##Additional camera to map a planet 
