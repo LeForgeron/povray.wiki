@@ -24,6 +24,8 @@ In case of scene with multiple cameras, each keyword can be followed by an usual
 ## Stereographic camera (for 3D vision from 2D image)
 
 
+![stereoschema](image/LeForgeronStereoSchema.png "stereo schema")
+
 The `right`'s length is adjusted automatically to take into account that there is two images. Just use the same `right` you would with a picture of half the width.
 
 Or think of it the other way : the view is HxW, the rendering is to be done for a Hx(2W).
