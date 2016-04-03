@@ -2,6 +2,12 @@
 ***
 # Master
 
+- A Mercurial version can be found at https://bitbucket.org/LeForgeron/povray
+- A Git version can be found at https://github.org/LeForgeron/povray
+- Website of the original: http://www.povray.org/
+- Repository of the original (in git format): https://github.com/POV-Ray/povray
+
+The branch to select is Master (for Mercurial and Git).
 
 Delta (2015-08-03) from povray/povray, master branch:
 

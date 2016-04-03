@@ -9,6 +9,8 @@ The source of a derivative of povray, with my personal additions.
 - Website of the original: http://www.povray.org/
 - Repository of the original (in git format): https://github.com/POV-Ray/povray
 
+The branch to select is Hg-povray (for Mercurial), Hgpovray (for Git)
+
 ## Quick view
 
 A tour of the experimental additions are visible at my page in the Official Wiki of povray.

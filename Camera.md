@@ -129,11 +129,11 @@ The left eye is on top, and the right eye is of course the lower part.
 - ratio 2:1
 
 ![mollweide](image/LeForgeronCamera_mollweide.png  "mollweide")
-###platecarree 
+###plate_carree 
 
 - ratio 2:1
 
-![platecarree](image/LeForgeronCamera_platecarree.png  "platecarree")
+![platecarree](image/LeForgeronCamera_platecarree.png  "plate_carree")
 ###van_der_grinten 
 
 - ratio 1:1
