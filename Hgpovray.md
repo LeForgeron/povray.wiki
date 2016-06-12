@@ -24,7 +24,7 @@ If you downloaded the branch, have a look at `distribution/scenes/hgpovray.htm`
 * :roller_coaster: [Splines](Splines): data access, six types
 * :camera: [Camera](Camera): data access, three fisheye types, stereographic and omni directional stereo, seventeen carthographic types
 * :envelope: [Tesselation](Tesselation): six methods from solid object to new mesh, gts import and export, stl import and export, nine transformations from mesh to new mesh
-* :package: [Object](Object): long auto-folding text, generalised symetric difference, object & data access from CSG, data access from mesh
+* :package: [Object](Object): long auto-folding text, generalised symetric difference, object & data access from CSG, data access from mesh, lemon
 * :rainbow: [Pattern](Pattern): user controled crackle, proximity, based on list of objects
 * :lollipop: [Warp](Warp): wrapping around four shapes
 

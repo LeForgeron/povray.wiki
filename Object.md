@@ -217,3 +217,40 @@ light_source { 10*<-10,10,-50>, 0.9 }
 light_source { 10*<5,10,-50>, 0.9 }
 light_source { 10*<10,10,-50>, 0.9 }
 ```
+
+## Lemon
+
+syntax is
+```
+lemon { 
+  <Base_Point>, Base_Radius, <Cap_Point>, Cap_Radius, Inner_Radius [open]
+  [OBJECTS_MODIFIERS...] 
+ } 
+```
+![Lemon](image/LeForgeronLemon.png "Lemon")
+```
+#version 3.7;
+global_settings { assumed_gamma 1.0 }
+
+camera { location -560*z
+         direction z
+         up y
+         right image_width*x/image_height
+         angle 5
+       }
+
+#include "colors.inc"
+
+lemon { -18*y-10*x, 0, 18*y-10*x, 0, 30 texture { pigment { color CH2RGB(30) filter 0.45 } } }
+lemon { +10*x+1*y, 5, 18*y+10*x, 0, 15 texture { pigment { color CH2RGB(100) filter 0.45 } } }
+lemon { -1*y+10*x, 5, -18*y+10*x, 5, 15 texture { pigment { color CH2RGB(150) filter 0.45 } } }
+
+box { 10*z-20*x-20*y, 10*z+20*x+20*y texture { pigment { color White }}}
+
+light_source { 10*<0,0,-20>, 0.9 }
+light_source { 10*<-5,10,-50>, 0.9 }
+light_source { 10*<-10,10,-50>, 0.9 }
+light_source { 10*<5,10,-50>, 0.9 }
+light_source { 10*<10,10,-50>, 0.9 }
+
+```
