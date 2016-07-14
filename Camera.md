@@ -14,12 +14,26 @@ These pieces of information are in read-only mode. You cannot use them to modify
 
 In case of scene with multiple cameras, each keyword can be followed by an usual array notation to access the relevant camera. (e.g. **camera_up[3]** for the fourth camera)
 
+## multiple cameras on the same image
+
+Multiple cameras on the same scene can be put in a grid which divides the rendered image in N horizontal and M vertical identical blocks. Filled from left to right, and from top to bottom, each block must have a declared camera (either as a `#declare` or `#local` identifier).
+
+- `camera` `{` `grid` _N_ _CameraId_{NxN} `}`
+- `camera` `{` `grid` _<N,M>_ _CameraId_{NxM} `}`
+
+```
+#declare C2= camera { fisheye_orthographic location <1,4,3> right    x/3*image_width/image_height angle 360 look_at <0,1,2> }
+#declare C3= camera { fisheye_equisolid_angle location <1,4,3> right    x/3*image_width/image_height angle 360 look_at <0,1,2> }
+#declare C4= camera { fisheye_stereographic location <1,4,3> right    x/3*image_width/image_height angle 360 look_at <0,1,2> }
+camera { grid <3,1> C2 C3 C4 }
+```
 ## other fisheye camera
 
 - `fisheye_orthographic` for r = F.sin(theta)
 - `fisheye_equisolid_angle` for r = F.2.sin(theta/2)
 - `fisheye_stereographic` for r = F.2.tan(theta/2)
 
+![3fisheyes](image/LeForgeronThreeFisheyes.png "other fisheye cameras")
 
 ## Stereographic camera (for 3D vision from 2D image)
 
