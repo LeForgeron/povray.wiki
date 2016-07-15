@@ -24,3 +24,5 @@ Delta (2015-08-03) from povray/povray, master branch:
 * fix for FS#331 (intersection causes quadric to disappear)
 * fix for memory corruption when using splines (might result in crash)
 * fix Julia fractal with hypercomplex, a typo made the .y component was used also as .z
+* cone & cylinder: UV mapping
+* ovus: added radius and distance parameters for more control of the object (with change of UV mapping)
