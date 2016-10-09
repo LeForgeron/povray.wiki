@@ -254,3 +254,120 @@ light_source { 10*<5,10,-50>, 0.9 }
 light_source { 10*<10,10,-50>, 0.9 }
 
 ```
+
+## rational_bezier_patch
+
+syntax is
+```
+rational_bezier_patch {
+  Usize, Vsize [accuracy Precision]
+  ULINE (repeated Vsize time)
+  [OBJECTS_MODIFIERS...] 
+ }
+
+ULINE := WEIGHTED_POINT (repeated Usize time)
+WEIGHTED_POINT := < X, Y, Z, W >
+```
+![Rational_Bezier_Patch](image/LeForgeronRBP.png "Rational_Bezier_Patch")
+```
+#version 3.7;
+global_settings{ assumed_gamma 1.0 }
+
+camera {location -30*z
+direction z
+up y
+right x*image_width/image_height
+angle 25
+rotate 40*x
+}
+
+#include "colors.inc"
+#include "woods.inc"
+cylinder { -6*y, 4*y, 1 open texture { pigment { White } } }
+
+#declare RA = seed(122);
+
+light_source { -100*z, 1 }
+light_source { 100*y, 1 }
+light_source { 100*y-100*z, 1 }
+light_source { 100*y-100*x, 1 }
+
+plane { y, -6
+texture { checker texture { pigment { Yellow } }  texture { pigment { Green } } }
+}
+#declare Texture = texture { T_Wood5 rotate 90*x };
+#declare R1=2;
+#declare R2=3;
+#declare R3=4;
+#declare R4=5;
+#declare R5=6;
+#declare S=1/5;
+#declare N=8/S;
+rational_bezier_patch{ 5,N+1 // accuracy 0.0000001
+#for(i,-4,4,S)
+#local In=rand(RA);
+<(R1+In)*cos(i),i,(R1+In)*sin(i),1> 
+<(R2+In/2)*cos(i),i+2*rand(RA),(R2+In/2)*sin(i),0.707> 
+<R3*cos(i),i,R3*sin(i),1> 
+<(R4-In/2)*cos(i),i-2*rand(RA),(R4-In/2)*sin(i),0.707> 
+<(R5-In)*cos(i),i,(R5-In)*sin(i),1> 
+#end
+texture { uv_mapping Texture scale <1/4, 1/34,1> }
+}
+```
+
+## skeleton of mesh
+
+syntax is
+```
+grid{ 
+  Mesh_object [, Diameter [, Normal ] ] 
+  [OBJECTS_MODIFIERS...] 
+ } 
+```
+* Diameter : for cylinders and spheres, default to 0.01
+* Normal : lenght of normals, default to 0 (not drawn)
+
+![Grid](image/LeForgeronGridMesh.png "Grid")
+```
+#version 3.7;
+global_settings { assumed_gamma 1.0 }
+
+camera { location -20*z
+ direction z
+ up y
+ right image_width*x/image_height
+ angle 4
+ look_at <0.5,0.5,0>
+}
+
+#include "colors.inc"
+
+#declare Mesh = 
+mesh2 {
+   vertex_vectors {
+      24, 
+      <0,0,0>, <0.5,0,0>, <0.5,0.5,0>, //1
+      <0.5,0,0>, <1,0,0>, <0.5,0.5,0>, //2
+      <1,0,0>, <1,0.5,0>, <0.5,0.5,0>, //3
+      <1,0.5,0>, <1,1,0>, <0.5,0.5,0>, //4
+      <1,1,0>, <0.5,1,0>, <0.5,0.5,0>, //5
+      <0.5,1,0>, <0,1,0>, <0.5,0.5,0>, //6
+      <0,1,0>, <0,0.5,0>, <0.5,0.5,0>, //7
+      <0,0.5,0>, <0,0,0>, <0.5,0.5,0>  //8
+   }
+   face_indices {
+      8, 
+      <0,1,2>,    <3,4,5>,       //1 2
+      <6,7,8>,    <9,10,11>,     //3 4
+      <12,13,14>, <15,16,17>,    //5 6
+      <18,19,20>, <21,22,23>     //7 8
+   }
+   pigment {rgb 1}
+}
+
+
+light_source { 10*<0,10,-20>, 0.9 }
+
+grid { Mesh, 0.04 texture { pigment { color rgb 0.75 } } }
+```
