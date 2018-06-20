@@ -10,9 +10,16 @@ This branch is used only for suggestion of corrections, or extensions without ad
 Hgpovray
 ========
 
-The source of a derivative of povray, with my personal additions.
+The source of a derivative of povray 3.7, with my personal additions.
 
 * [Documentation of additions](Hgpovray)
+
+Hgpovray38
+==========
+
+In progress, based on 3.8
+
+* [documentation of changes & additions](Hgpovray38)
 
 How to compile
 ==============
