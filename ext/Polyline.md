@@ -15,7 +15,7 @@ Similar to polygon, but using the absolute value of the winding number instead o
 
 ## Winding number
 
-!(winding number)[image/LeForgeronPolyline.png]
+![winding number](image/LeForgeronPolyline.png "winding number")
 
 ```povray
 polyline
