@@ -10,4 +10,4 @@ Changes from povray/povray, master branch:
 
 Additions to povray/povray, master branch:
 
-* render pattern: spiral
+* render pattern: [spiral](spiralRP)
