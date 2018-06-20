@@ -5,7 +5,7 @@
 Changes from povray/povray, master branch:
 
 * removed tiny rotation of text
-* fix for FS#324 (rendering mesh/mesh2 artifact, regression from 3.6) [FS#324](fs/fs324)
+* fix for FS#324 (rendering mesh/mesh2 artifact, regression from 3.6) [FS#324](fs324)
 * UV-mapping of Ovus is oriented the same way as lemon, cone, cylinder
 
 Additions to povray/povray, master branch:
