@@ -11,3 +11,4 @@ Changes from povray/povray, master branch:
 Additions to povray/povray, master branch:
 
 * render pattern: [spiral](spiralRP)
+* winding number filled polygon: [polyline](Polyline)
